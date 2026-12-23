@@ -142,8 +142,8 @@ layers:
   - END
   - PgUp
   - $$mdi:volume-high$$
-  - {t: '$$mdi:transfer$$', type: trans}
-  - '&Zero_Period'
+  - .
+  - '0'
   - {t: '1', h: '$$mdi:apple-keyboard-option$$'}
   - {t: '2', h: '$$mdi:apple-keyboard-control$$'}
   - {t: '3', h: '$$mdi:apple-keyboard-shift$$'}

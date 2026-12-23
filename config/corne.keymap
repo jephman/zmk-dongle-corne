@@ -23,14 +23,14 @@
     behaviors {
         td0: td0 {
             compatible = "zmk,behavior-tap-dance";
-            label = "TD0";
+            display-name = "TD0";
             #binding-cells = <0>;
             bindings = <&kp LEFT_SHIFT>, <&kp CAPS>;
         };
 
         hmr: hmr {
             compatible = "zmk,behavior-hold-tap";
-            label = "HMR";
+            display-name = "HMR";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
@@ -44,7 +44,7 @@
 
         hml: hml {
             compatible = "zmk,behavior-hold-tap";
-            label = "HML";
+            display-name = "HML";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
@@ -58,28 +58,28 @@
 
         EXT_SW: EXT_SW {
             compatible = "zmk,behavior-tap-dance";
-            label = "EXT_SW";
+            display-name = "EXT_SW";
             #binding-cells = <0>;
             bindings = <&ext_power EP_OFF>, <&ext_power EP_ON>;
         };
 
         OUT_SW: OUT_SW {
             compatible = "zmk,behavior-tap-dance";
-            label = "OUT_SW";
+            display-name = "OUT_SW";
             #binding-cells = <0>;
             bindings = <&out OUT_BLE>, <&out OUT_USB>;
         };
 
         tab_esc: tab_esc {
             compatible = "zmk,behavior-tap-dance";
-            label = "TAB_ESC";
+            display-name = "TAB_ESC";
             #binding-cells = <0>;
             bindings = <&kp TAB>, <&kp ESCAPE>;
         };
 
         SpaceTab: SpaceTab {
             compatible = "zmk,behavior-mod-morph";
-            label = "SPACETAB";
+            display-name = "SPACETAB";
             bindings = <&SpaceBackspace>, <&kp TAB>;
 
             #binding-cells = <0>;
@@ -88,7 +88,7 @@
 
         SpaceBackspace: SpaceBackspace {
             compatible = "zmk,behavior-mod-morph";
-            label = "SPACEBACKSPACE";
+            display-name = "SPACEBACKSPACE";
             bindings = <&kp SPACE>, <&kp BACKSPACE>;
 
             #binding-cells = <0>;
@@ -97,7 +97,7 @@
 
         layer_tap: layer_tap {
             compatible = "zmk,behavior-hold-tap";
-            label = "LAYER_TAP";
+            display-name = "LAYER_TAP";
             bindings = <&mo>, <&kp>;
 
             #binding-cells = <2>;
@@ -110,7 +110,7 @@
 
         AltArrow: AltArrow {
             compatible = "zmk,behavior-mod-morph";
-            label = "ALTARROW";
+            display-name = "ALTARROW";
             bindings = <&kp LEFT_ALT>, <&mo 1>;
 
             #binding-cells = <0>;
@@ -119,7 +119,7 @@
 
         NumFunc: NumFunc {
             compatible = "zmk,behavior-mod-morph";
-            label = "NUMFUNC";
+            display-name = "NUMFUNC";
             bindings = <&mo 5>, <&mo 6>;
 
             #binding-cells = <0>;
@@ -128,7 +128,7 @@
 
         Zero_Period: Zero_Period {
             compatible = "zmk,behavior-tap-dance";
-            label = "ZERO_PERIOD";
+            display-name = "ZERO_PERIOD";
             #binding-cells = <0>;
             bindings = <&kp NUMBER_0>, <&kp DOT>;
         };
@@ -185,14 +185,14 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp DOT &kp DOT &kp FSLH>;
-            label = "DIR";
+            display-name = "DIR";
         };
 
         eight_spaces: space_tab {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp SPACE &kp SPACE &kp SPACE &kp SPACE &kp SPACE &kp SPACE &kp SPACE &kp SPACE>;
-            label = "SPACE_TAB";
+            display-name = "SPACE_TAB";
         };
     };
 

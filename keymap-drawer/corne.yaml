@@ -88,39 +88,39 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   Symbols:
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - '@'
-  - $
-  - '?'
-  - _
-  - {t: '-', s: _}
-  - {t: \, s: '|'}
-  - {t: /, s: '?'}
-  - '|'
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - '&'
-  - (
-  - )
-  - '*'
-  - {t: '=', s: +}
-  - '{'
-  - '}'
   - '!'
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - '@'
   - '#'
-  - {t: '[', s: '{'}
-  - {t: ']', s: '}'}
-  - {t: '`', s: '~'}
-  - '~'
-  - +
+  - $
   - '%'
   - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: /, s: '?'}
+  - {t: \, s: '|'}
+  - '|'
+  - _
+  - +
+  - '{'
+  - '}'
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - '~'
+  - {t: '-', s: _}
+  - {t: '=', s: +}
+  - {t: '`', s: '~'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:transfer$$', type: trans}
   - {type: held}
@@ -173,7 +173,6 @@ layers:
   - {type: held alternate}
   - {t: '$$mdi:transfer$$', type: trans}
   Fn:
-  - {t: '$$mdi:backup-restore$$', type: bootloader}
   - F1
   - F2
   - F3
@@ -184,7 +183,8 @@ layers:
   - F8
   - F9
   - F10
-  - {t: '$$mdi:backup-restore$$', type: bootloader}
+  - F11
+  - F12
   - BT CLR ALL
   - $$mdi:bluetooth-off$$
   - {h: '1', s: '$$mdi:bluetooth-connect$$'}
@@ -195,8 +195,8 @@ layers:
   - PRINTSCREEN
   - SCROLLLOCK
   - PAUSE BREAK
-  - F11
-  - F12
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - '&OUT_SW'
   - '&EXT_SW'
   - {t: '$$mdi:minus-circle-outline$$', type: none}
@@ -430,7 +430,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - KP 0
   - {t: '$$mdi:transfer$$', type: trans}
-  Alt:
+  Game:
   - '&tab_esc'
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -491,4 +491,4 @@ combos:
 - p: [38, 29, 28, 27]
   k: {t: Homerow, h: toggle}
 - p: [37, 29, 28, 27]
-  k: {t: Alt, h: toggle}
+  k: {t: Game, h: toggle}

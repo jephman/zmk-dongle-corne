@@ -34,27 +34,5 @@ manifest:
     - name: zmk-oled-adapter
       remote: mctechnology17
       revision: main
-    - name: zmk-feature-split-esb
-      remote: badjeff
-      revision: main
-    - name: sdk-nrf
-      remote: badjeff
-      revision: v3.1-branch+zmk-fixes
-      path: nrf
-    - name: nrfxlib
-      remote: nrfconnect
-      revision: v3.1-branch
-      repo-path: sdk-nrfxlib
-      path: nrfxlib
-    - name: oberon-psa-crypto
-      remote: nrfconnect
-      revision: ncs-v3.1.1
-      repo-path: sdk-oberon-psa-crypto
-      path: modules/crypto/oberon-psa-crypto
-    - name: mbedtls
-      remote: nrfconnect
-      revision: ncs-v3.1.1
-      repo-path: sdk-mbedtls
-      path: modules/crypto/mbedtls
   self:
     path: config

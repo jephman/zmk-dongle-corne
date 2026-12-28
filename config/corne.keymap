@@ -4,6 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
+#include "esb_addr.dtsi"
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/ext_power.h>
